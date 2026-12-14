@@ -1,0 +1,102 @@
+# ==============================================================================
+# NANOPA 2025 (KRAI 2025) - .gitignore
+# Target: Arduino Mega 2560, ESP32 (Arduino IDE / Arduino CLI / PlatformIO)
+# ==============================================================================
+
+# --- Backup & Compressed Archives ---
+# Catatan: Arsip yang sudah terlanjur di-commit sebelumnya tetap dilacak Git
+# hingga dihapus dari index dengan: git rm --cached <nama-file>
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.old
+*.orig
+
+# --- Arduino IDE / Arduino CLI Build Artifacts ---
+build/
+arduino-build/
+.arduino/
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.lst
+*.lss
+*.sym
+*.o
+*.d
+*.a
+*.ino.cpp
+*.ino.d
+*.partitions.bin
+*.bootloader.bin
+*.merged.bin
+compile_commands.json
+
+# --- PlatformIO & ESP-IDF (jika migrasi di masa depan) ---
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# --- Serial Logs & Temporary Files ---
+*.log
+*.tmp
+*.temp
+*.dmp
+*.cache
+
+# --- Secrets & Local Configuration ---
+.env
+.env.*
+!.env.example
+secrets.h
+config_local.h
+
+# --- IDE & Text Editors ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# --- Operating System Files ---
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.directory
+.Trash-*
